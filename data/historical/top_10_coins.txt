@@ -1,8 +1,8 @@
 bitcoin
-ethereum
 tether
-binancecoin
+ethereum
 usd-coin
+binancecoin
 ripple
 solana
 figure-heloc
