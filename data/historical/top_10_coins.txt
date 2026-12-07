@@ -1,6 +1,6 @@
 bitcoin
-tether
 ethereum
+tether
 usd-coin
 binancecoin
 ripple
